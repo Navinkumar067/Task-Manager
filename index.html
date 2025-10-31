@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daily Task Manager</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>🗓️ Daily Task Manager</h1>
+
+      <div class="theme-toggle">
+        <label class="switch">
+          <input type="checkbox" id="themeSwitch">
+          <span class="slider"></span>
+        </label>
+        <span id="modeText">☀️ Light Mode</span>
+      </div>
+    </header>
+
+    <div class="task-input">
+      <input type="text" id="taskInput" placeholder="Add a new task..." />
+      <select id="category">
+        <option>Work</option>
+        <option>Study</option>
+        <option>Personal</option>
+        <option>Shopping</option>
+      </select>
+      <input type="date" id="dueDate">
+      <button id="addBtn">Add</button>
+    </div>
+
+    <div class="progress-container">
+      <div class="progress-bar" id="progressBar"></div>
+    </div>
+
+    <ul id="taskList"></ul>
+
+    <div class="actions">
+      <button id="clearCompleted">✅ Remove Completed</button>
+      <button id="clearAll">🗑️ Clear All</button>
+      <button id="downloadTasks">📥 Export Tasks</button>
+    </div>
+
+    <footer>
+      <p id="quote"></p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
